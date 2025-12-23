@@ -1,0 +1,5 @@
+<!-- Placeholder 16x16 icon -->
+<svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="16" height="16" rx="2" fill="#FF9900"/>
+<path d="M8 3L10 6L13 6L10.5 8.5L11.5 12L8 10L4.5 12L5.5 8.5L3 6L6 6L8 3Z" fill="white"/>
+</svg>
